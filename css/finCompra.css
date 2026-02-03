@@ -1,0 +1,141 @@
+/* RESET BÁSICO */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Noto Sans', sans-serif;
+    background:#f5f1ea;
+    color:#333;
+}
+
+/* TÍTULO PRINCIPAL */
+.title{
+    text-align:center;
+    font-family:'Lavishly Yours', cursive;
+    font-size:64px;
+    margin:40px 0 30px;
+    color:#333;
+}
+
+/* CONTENEDOR PRINCIPAL DEL CARRITO */
+.cart-container{
+    max-width:900px;
+    margin:0 auto 80px;
+    background:rgba(255,255,255,0.45);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    padding:40px;
+}
+
+/* TÍTULOS */
+.cart-container h1{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:40px;
+    color:#444;
+}
+
+.cart-container h2{
+    text-align:center;
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+/* LINK VOLVER */
+.volver{
+    display:block;
+    text-align:center;
+    margin-top:10px;
+    color:#333;
+    text-decoration:underline;
+}
+
+/* TABLA */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:40px;
+}
+
+th{
+    font-size:14px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:#666;
+    padding:16px 10px;
+    border-bottom:1px solid rgba(0,0,0,0.15);
+}
+
+td{
+    padding:18px 10px;
+    text-align:center;
+    font-size:15px;
+    border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+/* FILA TOTAL */
+tr:last-child td{
+    font-weight:600;
+    font-size:16px;
+}
+
+/* BOTONES + - */
+td form input[type="submit"]{
+    background:rgba(255,255,255,0.4);
+    border:none;
+    padding:6px 14px;
+    font-size:16px;
+    cursor:pointer;
+    transition:background 0.3s ease;
+}
+
+td form input[type="submit"]:hover{
+    background:rgba(255,255,255,0.7);
+}
+
+td strong{
+    font-size:16px;
+    margin:0 8px;
+}
+
+/* BOTONES PRINCIPALES */
+.buton1,
+.buton{
+    background:rgba(183,147,141,0.65);
+    color:white;
+    border:none;
+    padding:14px 40px;
+    font-size:15px;
+    letter-spacing:1px;
+    cursor:pointer;
+    margin:20px auto 0;
+    display:block;
+    transition:all 0.3s ease;
+}
+
+.buton1:hover,
+.buton:hover{
+    background:rgba(183,147,141,0.9);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .cart-container{
+        padding:25px;
+    }
+
+    .title{
+        font-size:48px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    th, td{
+        padding:12px 6px;
+    }
+}

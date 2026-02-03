@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans', sans-serif;
+    background: #f5f1ea;
+}
+
+
+.imgHead {
+    margin-top: 60px;   /* ESTO es lo que lo baja */
+    text-align: center;
+}
+
+.imgHead h1 {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 80px;
+    color: black;
+}
+
+
+/* NAV VACÍO */
+.nav-simple {
+    height: 10px;
+}
+
+/* CARRITO */
+.cart {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.cart img {
+    width: 28px;
+}
+
+.circle {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: #b89b5e;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ===== PIEL / POLIPIEL ARRIBA ===== */
+.top-products {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 60px 0;
+}
+
+.top-product {
+    position: relative;
+    display: block;
+}
+
+.top-product img {
+    width: 420px;
+    border-radius: 24px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* SOMBRA + ZOOM */
+.top-product:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+}
+
+/* TEXTO PIEL / POLIPIEL ARRIBA */
+.top-text {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    font-family: 'Signika Negative', sans-serif;
+    font-size: 26px;
+    letter-spacing: 4px;
+    color:black;
+}
+
+
+/* PRODUCTOS */
+.bottom-products {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.bottom-product {
+    display: inline-block;
+    margin: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+.bottom-product img {
+    width: 250px;
+    border-radius: 18px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.bottom-product:hover img {
+    transform: scale(1.08);
+    filter: brightness(80%);
+}
+
+/* TEXTO PRODUCTO */
+.image-text,
+.image-text2,
+.image-text3,
+.image-text4,
+.image-text5,
+.image-text6 {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    background: rgba(0,0,0,0.3);
+    color: white;
+    padding: 6px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.bottom-product:hover .image-text,
+.bottom-product:hover .image-text2,
+.bottom-product:hover .image-text3,
+.bottom-product:hover .image-text4,
+.bottom-product:hover .image-text5,
+.bottom-product:hover .image-text6 {
+    opacity: 1;
+}
+
+/* FAVORITO */
+.fav {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fav:hover {
+    background: #b89b5e;
+    color: #111;
+}
+
+.fav.active {
+    background: #e63946;
+}
+
